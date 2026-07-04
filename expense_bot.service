@@ -1,0 +1,14 @@
+[Unit]
+Description=Shaxsiy Moliya Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/expense_bot
+ExecStart=/root/expense_bot/venv/bin/python /root/expense_bot/main.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
